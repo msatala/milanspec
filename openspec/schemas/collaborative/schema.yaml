@@ -162,20 +162,20 @@ artifacts:
       - **Trivial**: Decisions safe for the agent to make automatically
           
       **Workflow**:
-      
-      a. Make a thorough analysis to identify if there are any **high-level decisions** to be made.
+
+      a. Explore and analyze the codebase to identify if there are any **high-level decisions** to be made.
       b. Use `superpowers:brainstorming` to go through these high-level decisions one-by-one with the user. Note that a high-level decision can invalidate other high-level decisions.
       c. Return to step (a) until there are no more high-level decisions.
       d. Document all high-level decisions per openspec instructions.
       e. If there are any **UI-level decisions**, use `superpowers:brainstorming` to go through these with the user. Document all high-level decisions per openspec instructions.
-      f. Make a thorough analysis to identify all **low-level decisions**.
+      f. Explore and analyze the codebase to identify all **low-level decisions**.
       g. Document all low-level decisions per openspec instructions.
 
       **For large changes** where analyzing all high-level decisions at once is impractical:
       a. Identify which components are affected by the change.
       b. Establish the hierarchy from top-level to bottom-level (e.g., data-model → database → backend → frontend).
       c. Perform a separate decision analysis workflow for each component, moving from top-level components to bottom-level components.
-      
+
       **Note**: A decision in a lower-level component can invalidate a decision in a higher-level component. If this happens, go back to the affected higher-level component and re-evaluate.
 
       **Risks / Trade-offs section**: Don't brainstorm this section. Write it automatically based on the decisions made.

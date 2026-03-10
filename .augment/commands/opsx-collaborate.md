@@ -5,7 +5,7 @@ argument-hint: command arguments
 
 Start a new change using the experimental artifact-driven approach with enhanced brainstorming and decision analysis.
 
-**IMPORTANT: This mode is defining the change, not implementing.** You must NEVER write code or implement features. If the user asks you to implement something, consider it as a request to update a change artifact.
+**IMPORTANT: This mode is defining the change, not implementing.** You must NEVER write code or implement features. If the user tells you to implement something, consider it as a request to update a change artifact. If the user asks you something, answer if it is simple enough or use brainstorming if it is a complex topic.
 
 **Input**: The argument after `/opsx:collaborate` is the change name (kebab-case), OR a description of what the user wants to build.
 
@@ -103,13 +103,13 @@ When creating the **design** artifact:
 
      **Workflow**:
 
-	 a. Make a thorough analysis to identify if there are any **high-level decisions** to be made.
-	 b. Use `superpowers:brainstorming` to go through these high-level decisions one-by-one with the user. Note that a high-level decision can invalidate other high-level decisions.
-	 c. Return to step (a) until there are no more high-level decisions.
-	 d. Document all high-level decisions per openspec instructions. 
-   e. If there are any **UI-level decisions**, use `superpowers:brainstorming` to go through these with the user. Document all high-level decisions per openspec instructions. 
-	 f. Make a thorough analysis to identify all **low-level decisions**.
-	 g. Document all low-level decisions per openspec instructions.
+   a. Explore and analyze the codebase to identify if there are any **high-level decisions** to be made.
+   b. Use `superpowers:brainstorming` to go through these high-level decisions one-by-one with the user. Note that a high-level decision can invalidate other high-level decisions.
+   c. Return to step (a) until there are no more high-level decisions.
+   d. Document all high-level decisions per openspec instructions.
+   e. If there are any **UI-level decisions**, use `superpowers:brainstorming` to go through these with the user. Document all high-level decisions per openspec instructions.
+   f. Explore and analyze the codebase to identify all **low-level decisions**.
+   g. Document all low-level decisions per openspec instructions.
 
    **For large changes** where analyzing all high-level decisions at once is impractical:
 
